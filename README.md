@@ -7,7 +7,7 @@
 
 ![Javascript](https://img.shields.io/badge/Javascript-111111?logo=javascript&style=flat-square&logoColor=#F7DF1E)
 ![Typescript](https://img.shields.io/badge/Typecript-007ACC?logo=typescript&logoColor=white&style=flat-square)
-![C# / .NET](https://img.shields.io/badge/C%23%2F%20.NET-512BD4?logo=dotnet&logoColor=white&style=flat-square)
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=Go&logoColor=white&style=flat-square)
 ![HTML](https://img.shields.io/badge/HTML-e44d26?logo=html5&logoColor=white&style=flat-square)
 ![CSS](https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white&style=flat-square)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?logo=graphql&logoColor=white&style=flat-square)
